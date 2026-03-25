@@ -3,10 +3,10 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
-    public float moveSpeed = 5f;
-    public float mouseSensitivity = 2f;
+    public float moveSpeed = 2f;
+    public float mouseSensitivity = 1f;
     public float gravity = -9.81f;
-    public float jumpForce = 1.5f;
+    public float jumpForce = 0.6f;
 
     public Transform cameraHolder;
 
